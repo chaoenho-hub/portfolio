@@ -61,7 +61,7 @@
       "thumb": "images/mww96j33-__autonomous_urbanism-28.png",
       "video": "",
       "order": 100,
-      "group": "論文",
+      "group": "未來城市",
       "featured": true,
       "pc": {
         "bg": "#d9efed",
@@ -87,7 +87,7 @@
       "thumb": "images/mww98hqn-_2.jpg",
       "video": "https://www.youtube.com/watch?v=Sc7cnGOhSj4",
       "order": 99,
-      "group": "畢業設計",
+      "group": "記憶與城市",
       "featured": true,
       "pc": {
         "bg": "#121415",
@@ -113,38 +113,12 @@
       "thumb": "images/mww98vke-44_4_.jpg",
       "video": "",
       "order": 98,
-      "group": "公共建築",
+      "group": "記憶與城市",
       "featured": false,
       "pc": {
         "bg": "#2f3035",
         "fg": "#ecebe7",
         "accent": "#c9b38a"
-      }
-    },
-    {
-      "id": "p4",
-      "title": "Visual Mediations: Regional Art Museum",
-      "sub": "視覺中介：地區美術館",
-      "year": "2019",
-      "cat": "美術館",
-      "loc": "淡水國小",
-      "award": "",
-      "credits": "INSTRUCTOR / 顏亮平\nPROGRAM / 美術館\nSITE / 淡水國小",
-      "desc": "我將美術館看作是視覺中介，一個傳遞者的角色，乘載著不同人對於淡水這塊地域的看法、以及對於藝術的想像。\n我著重在基地分析與美術館定位之探討。由大尺度至小尺度的地景觀察，找尋基地對於建築本體的影響。\n\nI see the museum as a visual mediator: a carrier of people's different views of Tamsui and their imaginations of art. I therefore focused on analyzing the site and defining the museum's role, observing the landscape from the large scale to the small to understand how the site shapes the building.",
-      "images": [
-        "images/image23.jpg",
-        "images/image24.jpg",
-        "images/image25.jpg"
-      ],
-      "thumb": "images/mww99ogm-_.jpg",
-      "video": "",
-      "order": 97,
-      "group": "公共建築",
-      "featured": false,
-      "pc": {
-        "bg": "#eef1f2",
-        "fg": "#1b1b1a",
-        "accent": "#3f5a62"
       }
     },
     {
@@ -164,8 +138,8 @@
       ],
       "thumb": "images/mww9a3sx-22_1_.JPG",
       "video": "",
-      "order": 96,
-      "group": "公共建築",
+      "order": 97,
+      "group": "記憶與城市",
       "featured": false,
       "pc": {
         "bg": "#1c1c1c",
@@ -190,39 +164,13 @@
       ],
       "thumb": "images/mww9baq1-11_3_.jpg",
       "video": "",
-      "order": 95,
-      "group": "公共建築",
+      "order": 96,
+      "group": "記憶與城市",
       "featured": true,
       "pc": {
         "bg": "#f6ead2",
         "fg": "#2a1a10",
         "accent": "#c2401f"
-      }
-    },
-    {
-      "id": "p7",
-      "title": "21st-Century Co-housing",
-      "sub": "重疊：21世紀共享住宅型態研究",
-      "year": "2019",
-      "cat": "社會住宅",
-      "loc": "北投中心新村",
-      "award": "",
-      "credits": "INSTRUCTOR / 林珍瑩\nPROGRAM / 社會住宅\nSITE / 北投中心新村",
-      "desc": "當21世紀末，台灣多數人年齡藉在65歲，平均壽命140歲，常態的生活習慣將發生劇烈的改變。憂鬱症、孤獨死成為比起癌症更讓人頭痛的問題，社會住宅在21世紀成為了大人俱樂部的代稱，這裡凝聚了來自不同地方、血緣的人們，這裡是找尋夥伴們相聚時的快樂與心理的依存性的所在地。\n\nBy the end of the 21st century, the average age in Taiwan will be around 65, and life expectancy will reach 140 years. Everyday lifestyles will change dramatically, and depression and loneliness will become greater concerns than cancer. Social housing will become a byword for \"adult clubs,\" bringing together people from different places who are not related by blood. It will be a place to find the joy and emotional support that come from being with friends.",
-      "images": [
-        "images/image35.jpg",
-        "images/image36.jpg",
-        "images/image37.jpg"
-      ],
-      "thumb": "images/mww9av04-_.jpg",
-      "video": "",
-      "order": 94,
-      "group": "住宅",
-      "featured": false,
-      "pc": {
-        "bg": "#f1eef4",
-        "fg": "#1b1b1a",
-        "accent": "#7b5fa0"
       }
     },
     {
@@ -242,8 +190,8 @@
       ],
       "thumb": "images/mww9bw2c-33_2_.JPG",
       "video": "",
-      "order": 93,
-      "group": "公共建築",
+      "order": 95,
+      "group": "記憶與城市",
       "featured": false,
       "pc": {
         "bg": "#f5edef",
@@ -252,28 +200,55 @@
       }
     },
     {
-      "id": "p9",
-      "title": "Time Camping",
-      "sub": "時間營場：澎湖赤崁村",
-      "year": "2021",
-      "cat": "多用途營地規劃",
-      "loc": "澎湖赤崁村",
+      "id": "p4",
+      "title": "Visual Mediations: Regional Art Museum",
+      "sub": "視覺中介：地區美術館",
+      "year": "2019",
+      "cat": "美術館",
+      "loc": "淡水國小",
       "award": "",
-      "credits": "INSTRUCTOR / 鄭泰昇、劉舜仁\nPROGRAM / 多用途營地規劃\nSITE / 澎湖赤崁村",
-      "desc": "《澎湖廳志》〈風俗卷〉寫道：「築牆用咾咕石，皆掘於內海波間。社外附近瞍園，一用咾咕石周圍堆砌短垣，謂之宅者。澎人多圍宅種菜。必有井而後可築屋。」菜宅常常伴隨著蘆竹、銀合歡等，並不是種了菜就沒事，還要拔草。給它生，再來拔，形成自然與社區的常態週期。\n\n1. 以時間軸為概念，思考建築的進場與退場\n2. 設計能被閱讀時間性的建築，好似時間本身也在此露營、暫時停滯\n3. 外來者－以海洋學舍季，吸引學生與遊客認識澎湖島，深度旅遊，以教育為目的種下認同感的因子\n4. 居民－青年人口外移；現在居民多為高齡者，第一代人與第二代人所認知的白沙鄉老家已不同，如何讓青年對於這裡有歸屬感，再次詮釋澎湖的海洋與在地文化。",
+      "credits": "INSTRUCTOR / 顏亮平\nPROGRAM / 美術館\nSITE / 淡水國小",
+      "desc": "我將美術館看作是視覺中介，一個傳遞者的角色，乘載著不同人對於淡水這塊地域的看法、以及對於藝術的想像。\n我著重在基地分析與美術館定位之探討。由大尺度至小尺度的地景觀察，找尋基地對於建築本體的影響。\n\nI see the museum as a visual mediator: a carrier of people's different views of Tamsui and their imaginations of art. I therefore focused on analyzing the site and defining the museum's role, observing the landscape from the large scale to the small to understand how the site shapes the building.",
       "images": [
-        "images/image43.jpg",
-        "images/image44.jpg"
+        "images/image23.jpg",
+        "images/image24.jpg",
+        "images/image25.jpg"
       ],
-      "thumb": "images/mww9cf7j-0-10.jpg",
+      "thumb": "images/mww99ogm-_.jpg",
       "video": "",
-      "order": 92,
-      "group": "地景與裝置",
+      "order": 94,
+      "group": "記憶與城市",
       "featured": false,
       "pc": {
-        "bg": "#e3e9f2",
+        "bg": "#eef1f2",
         "fg": "#1b1b1a",
-        "accent": "#46638f"
+        "accent": "#3f5a62"
+      }
+    },
+    {
+      "id": "p7",
+      "title": "21st-Century Co-housing",
+      "sub": "重疊：21世紀共享住宅型態研究",
+      "year": "2019",
+      "cat": "社會住宅",
+      "loc": "北投中心新村",
+      "award": "",
+      "credits": "INSTRUCTOR / 林珍瑩\nPROGRAM / 社會住宅\nSITE / 北投中心新村",
+      "desc": "當21世紀末，台灣多數人年齡藉在65歲，平均壽命140歲，常態的生活習慣將發生劇烈的改變。憂鬱症、孤獨死成為比起癌症更讓人頭痛的問題，社會住宅在21世紀成為了大人俱樂部的代稱，這裡凝聚了來自不同地方、血緣的人們，這裡是找尋夥伴們相聚時的快樂與心理的依存性的所在地。\n\nBy the end of the 21st century, the average age in Taiwan will be around 65, and life expectancy will reach 140 years. Everyday lifestyles will change dramatically, and depression and loneliness will become greater concerns than cancer. Social housing will become a byword for \"adult clubs,\" bringing together people from different places who are not related by blood. It will be a place to find the joy and emotional support that come from being with friends.",
+      "images": [
+        "images/image35.jpg",
+        "images/image36.jpg",
+        "images/image37.jpg"
+      ],
+      "thumb": "images/mww9av04-_.jpg",
+      "video": "",
+      "order": 93,
+      "group": "居住與高齡",
+      "featured": false,
+      "pc": {
+        "bg": "#f1eef4",
+        "fg": "#1b1b1a",
+        "accent": "#7b5fa0"
       }
     },
     {
@@ -293,8 +268,8 @@
       ],
       "thumb": "images/mww9cw9i-_.jpg",
       "video": "",
-      "order": 91,
-      "group": "公共建築",
+      "order": 92,
+      "group": "居住與高齡",
       "featured": true,
       "pc": {
         "bg": "#f2e8f3",
@@ -303,27 +278,28 @@
       }
     },
     {
-      "id": "p11",
-      "title": "Bamboo Pavilion",
-      "sub": "竹構造實作",
-      "year": "2016",
-      "cat": "Pavilion",
-      "loc": "淡水",
+      "id": "p9",
+      "title": "Time Camping",
+      "sub": "時間營場：澎湖赤崁村",
+      "year": "2021",
+      "cat": "多用途營地規劃",
+      "loc": "澎湖赤崁村",
       "award": "",
-      "credits": "INSTRUCTOR / 許偉揚\nPROGRAM / Pavilion\nTEAM / 林家慶、李祐瑄、莊皓鈞、李俊旻、賀昭恩、陳威全、周宗賢\nSITE / 淡水",
-      "desc": "「昊頂，蒼穹」\n是人們仰望星空的驛站，\n是一種想像，\n一種，\n在慌亂世界中的依循。\n\n\"Sky\"\nIt is a station where people\ngaze up at the starry night,\nan imagination,\na kind of\nguidance in a chaotic world.",
+      "credits": "INSTRUCTOR / 鄭泰昇、劉舜仁\nPROGRAM / 多用途營地規劃\nSITE / 澎湖赤崁村",
+      "desc": "《澎湖廳志》〈風俗卷〉寫道：「築牆用咾咕石，皆掘於內海波間。社外附近瞍園，一用咾咕石周圍堆砌短垣，謂之宅者。澎人多圍宅種菜。必有井而後可築屋。」菜宅常常伴隨著蘆竹、銀合歡等，並不是種了菜就沒事，還要拔草。給它生，再來拔，形成自然與社區的常態週期。\n\n1. 以時間軸為概念，思考建築的進場與退場\n2. 設計能被閱讀時間性的建築，好似時間本身也在此露營、暫時停滯\n3. 外來者－以海洋學舍季，吸引學生與遊客認識澎湖島，深度旅遊，以教育為目的種下認同感的因子\n4. 居民－青年人口外移；現在居民多為高齡者，第一代人與第二代人所認知的白沙鄉老家已不同，如何讓青年對於這裡有歸屬感，再次詮釋澎湖的海洋與在地文化。",
       "images": [
-        "images/image50.jpg"
+        "images/image43.jpg",
+        "images/image44.jpg"
       ],
-      "thumb": "images/mww9dn9m-_.jpg",
+      "thumb": "images/mww9cf7j-0-10.jpg",
       "video": "",
-      "order": 90,
-      "group": "地景與裝置",
+      "order": 91,
+      "group": "居住與高齡",
       "featured": false,
       "pc": {
-        "bg": "#e6efe8",
+        "bg": "#e3e9f2",
         "fg": "#1b1b1a",
-        "accent": "#3d6b4b"
+        "accent": "#46638f"
       }
     },
     {
@@ -341,13 +317,37 @@
       ],
       "thumb": "images/mww9eoqu-_.jpg",
       "video": "",
-      "order": 89,
-      "group": "住宅",
+      "order": 90,
+      "group": "居住與高齡",
       "featured": false,
       "pc": {
         "bg": "#f4f4f2",
         "fg": "#1b1b1a",
         "accent": "#a33a2a"
+      }
+    },
+    {
+      "id": "p11",
+      "title": "Bamboo Pavilion",
+      "sub": "竹構造實作",
+      "year": "2016",
+      "cat": "Pavilion",
+      "loc": "淡水",
+      "award": "",
+      "credits": "INSTRUCTOR / 許偉揚\nPROGRAM / Pavilion\nTEAM / 林家慶、李祐瑄、莊皓鈞、李俊旻、賀昭恩、陳威全、周宗賢\nSITE / 淡水",
+      "desc": "「昊頂，蒼穹」\n是人們仰望星空的驛站，\n是一種想像，\n一種，\n在慌亂世界中的依循。\n\n\"Sky\"\nIt is a station where people\ngaze up at the starry night,\nan imagination,\na kind of\nguidance in a chaotic world.",
+      "images": [
+        "images/image50.jpg"
+      ],
+      "thumb": "images/mww9dn9m-_.jpg",
+      "video": "",
+      "order": 89,
+      "group": "實作",
+      "featured": false,
+      "pc": {
+        "bg": "#e6efe8",
+        "fg": "#1b1b1a",
+        "accent": "#3d6b4b"
       }
     }
   ]
