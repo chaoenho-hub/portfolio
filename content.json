@@ -24,7 +24,12 @@
         "h": "Award",
         "t": "2021  臺北市建築師公會學生畢業設計競圖 特別獎\n2024  TRAA 學生論文獎 首獎\n2024  臺灣建築學會 優良碩士論文獎"
       }
-    ]
+    ],
+    "contact": {
+      "email": "",
+      "instagram": "",
+      "linkedin": ""
+    }
   },
   "theme": {
     "bg": "#e0e0e0",
@@ -54,7 +59,14 @@
       ],
       "thumb": "images/mww96j33-__autonomous_urbanism-28.png",
       "video": "",
-      "order": 100
+      "order": 100,
+      "group": "論文",
+      "featured": true,
+      "pc": {
+        "bg": "#d9efed",
+        "fg": "#1b1b1a",
+        "accent": "#d2534f"
+      }
     },
     {
       "id": "p2",
@@ -73,7 +85,14 @@
       ],
       "thumb": "images/mww98hqn-_2.jpg",
       "video": "https://www.youtube.com/watch?v=Sc7cnGOhSj4",
-      "order": 99
+      "order": 99,
+      "group": "畢業設計",
+      "featured": true,
+      "pc": {
+        "bg": "#121415",
+        "fg": "#eef2f3",
+        "accent": "#e8a33d"
+      }
     },
     {
       "id": "p3",
@@ -92,7 +111,14 @@
       ],
       "thumb": "images/mww98vke-44_4_.jpg",
       "video": "",
-      "order": 98
+      "order": 98,
+      "group": "公共建築",
+      "featured": false,
+      "pc": {
+        "bg": "#2f3035",
+        "fg": "#ecebe7",
+        "accent": "#c9b38a"
+      }
     },
     {
       "id": "p4",
@@ -111,7 +137,14 @@
       ],
       "thumb": "images/mww99ogm-_.jpg",
       "video": "",
-      "order": 97
+      "order": 97,
+      "group": "公共建築",
+      "featured": false,
+      "pc": {
+        "bg": "#eef1f2",
+        "fg": "#1b1b1a",
+        "accent": "#3f5a62"
+      }
     },
     {
       "id": "p5",
@@ -130,7 +163,14 @@
       ],
       "thumb": "images/mww9a3sx-22_1_.JPG",
       "video": "",
-      "order": 96
+      "order": 96,
+      "group": "公共建築",
+      "featured": false,
+      "pc": {
+        "bg": "#1c1c1c",
+        "fg": "#e9e9e9",
+        "accent": "#bdbdbd"
+      }
     },
     {
       "id": "p6",
@@ -149,7 +189,14 @@
       ],
       "thumb": "images/mww9baq1-11_3_.jpg",
       "video": "",
-      "order": 95
+      "order": 95,
+      "group": "公共建築",
+      "featured": true,
+      "pc": {
+        "bg": "#f6ead2",
+        "fg": "#2a1a10",
+        "accent": "#c2401f"
+      }
     },
     {
       "id": "p7",
@@ -168,7 +215,14 @@
       ],
       "thumb": "images/mww9av04-_.jpg",
       "video": "",
-      "order": 94
+      "order": 94,
+      "group": "住宅",
+      "featured": false,
+      "pc": {
+        "bg": "#f1eef4",
+        "fg": "#1b1b1a",
+        "accent": "#7b5fa0"
+      }
     },
     {
       "id": "p8",
@@ -187,7 +241,14 @@
       ],
       "thumb": "images/mww9bw2c-33_2_.JPG",
       "video": "",
-      "order": 93
+      "order": 93,
+      "group": "公共建築",
+      "featured": false,
+      "pc": {
+        "bg": "#f5edef",
+        "fg": "#1b1b1a",
+        "accent": "#c45a74"
+      }
     },
     {
       "id": "p9",
@@ -205,7 +266,14 @@
       ],
       "thumb": "images/mww9cf7j-0-10.jpg",
       "video": "",
-      "order": 92
+      "order": 92,
+      "group": "地景與裝置",
+      "featured": false,
+      "pc": {
+        "bg": "#e3e9f2",
+        "fg": "#1b1b1a",
+        "accent": "#46638f"
+      }
     },
     {
       "id": "p10",
@@ -224,7 +292,14 @@
       ],
       "thumb": "images/mww9cw9i-_.jpg",
       "video": "",
-      "order": 91
+      "order": 91,
+      "group": "公共建築",
+      "featured": true,
+      "pc": {
+        "bg": "#f2e8f3",
+        "fg": "#1b1b1a",
+        "accent": "#2f9aa6"
+      }
     },
     {
       "id": "p11",
@@ -241,7 +316,14 @@
       ],
       "thumb": "images/mww9dn9m-_.jpg",
       "video": "",
-      "order": 90
+      "order": 90,
+      "group": "地景與裝置",
+      "featured": false,
+      "pc": {
+        "bg": "#e6efe8",
+        "fg": "#1b1b1a",
+        "accent": "#3d6b4b"
+      }
     },
     {
       "id": "p12",
@@ -258,7 +340,14 @@
       ],
       "thumb": "images/mww9eoqu-_.jpg",
       "video": "",
-      "order": 89
+      "order": 89,
+      "group": "住宅",
+      "featured": false,
+      "pc": {
+        "bg": "#f4f4f2",
+        "fg": "#1b1b1a",
+        "accent": "#a33a2a"
+      }
     }
   ]
 }
