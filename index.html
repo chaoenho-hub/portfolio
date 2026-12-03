@@ -171,7 +171,8 @@ main,section,footer,.bar{position:relative}
 .profile .ph::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--accent);border-radius:4px;z-index:-1}
 .profile h2{font:700 clamp(32px,5vw,64px)/1.02 var(--disp);letter-spacing:-.03em;margin:0 0 28px}
 .intro{max-width:34em;margin:-6px 0 40px;font-size:clamp(15.5px,1.3vw,17px);line-height:1.95}
-.intro p{margin:0 0 1em}.intro p:first-child{font-weight:500}
+.intro p{margin:0 0 1em}
+.intro.en{color:var(--mute);font-size:clamp(14.5px,1.15vw,15.5px);line-height:1.8;margin-top:-16px;padding-top:22px;border-top:1px solid var(--line)}.intro.en:empty{display:none}.intro p:first-child{font-weight:500}
 .cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 36px}
 .cv h4{font:500 12px/1.4 var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
 .cv p{margin:0;white-space:pre-line;font-size:14.5px;line-height:1.85}
@@ -327,7 +328,7 @@ textarea.s{min-height:80px}
 
   <section class="profile" id="aboutme" hidden>
     <div class="ph rv"><img id="photo" alt=""></div>
-    <div class="rv" style="--d:.12s"><div class="eyebrow">ABOUT</div><h2 id="greet"></h2><div class="intro" id="intro"></div><div class="cv" id="cv"></div></div>
+    <div class="rv" style="--d:.12s"><div class="eyebrow">ABOUT</div><h2 id="greet"></h2><div class="intro" id="intro"></div><div class="intro en" id="introen" lang="en"></div><div class="cv" id="cv"></div></div>
   </section>
 </div>
 
@@ -421,6 +422,8 @@ function renderInfo(){
   if(info.photo)$('#photo').src=src(info.photo);
   $('#photo').parentNode.hidden=!info.photo;
   $('#greet').textContent=info.greet||'';
+  const paras=s=>String(s||'').split(/\n\s*\n/).filter(x=>x.trim()).map(x=>'<p>'+esc(x.trim()).replace(/\n/g,'<br>')+'</p>').join('');
+  $('#introen').innerHTML=paras(info.introEn);
   $('#intro').innerHTML=String(info.intro||'').split(/\n\s*\n/).filter(s=>s.trim()).map(s=>'<p>'+esc(s.trim()).replace(/\n/g,'<br>')+'</p>').join('');
   $('#cv').innerHTML=cv.map(s=>'<div><h4>'+esc(s.h)+'</h4><p>'+esc(s.t)+'</p></div>').join('');
   const c=info.contact||{},L=[];
@@ -669,12 +672,12 @@ async function save(){
 }
 let idraft=null;
 function openInfo(){
-  idraft=JSON.parse(JSON.stringify({intro:info.intro||'',siteName:info.siteName||"Hi, I'm Chaoen",name:info.name,role:info.role,about:info.about,greet:info.greet||'',photo:info.photo||'',banner:info.banner||'',cv:info.cv||[],contact:Object.assign({email:'',instagram:'',linkedin:''},info.contact||{})}));
+  idraft=JSON.parse(JSON.stringify({intro:info.intro||'',introEn:info.introEn||'',siteName:info.siteName||"Hi, I'm Chaoen",name:info.name,role:info.role,about:info.about,greet:info.greet||'',photo:info.photo||'',banner:info.banner||'',cv:info.cv||[],contact:Object.assign({email:'',instagram:'',linkedin:''},info.contact||{})}));
   drawInfo();
 }
 function keepInfo(){
   if(!idraft||!$('#i-name'))return;
-  idraft.siteName=$('#i-site').value;idraft.name=$('#i-name').value;idraft.role=$('#i-role').value;idraft.about=$('#i-about').value;idraft.greet=$('#i-greet').value;idraft.intro=$('#i-intro').value;
+  idraft.siteName=$('#i-site').value;idraft.name=$('#i-name').value;idraft.role=$('#i-role').value;idraft.about=$('#i-about').value;idraft.greet=$('#i-greet').value;idraft.intro=$('#i-intro').value;idraft.introEn=$('#i-introen').value;
   idraft.cv=idraft.cv.map((s,n)=>({h:$('[data-cvh="'+n+'"]').value,t:$('[data-cvt="'+n+'"]').value}));
   idraft.contact={email:$('#i-email').value.trim(),instagram:$('#i-ig').value.trim(),linkedin:$('#i-li').value.trim()};
 }
@@ -688,6 +691,7 @@ function drawInfo(){
   '<label>個人照片</label><div class="pick">'+(d.photo?'<img src="'+src(d.photo)+'" alt="">':'')+'<input type="file" id="i-photo" accept="image/*"></div>'+
   '<label>個人區標題</label><input id="i-greet" value="'+esc(d.greet)+'">'+
   '<label>關於我（空一行＝分段）</label><textarea id="i-intro">'+esc(d.intro)+'</textarea>'+
+  '<label>關於我・英文版（顯示在中文下方，留空就不顯示）</label><textarea id="i-introen">'+esc(d.introEn)+'</textarea>'+
   '<label>Personal Info 區塊（左：標題，右：內容，一行一項）</label>'+
   d.cv.map((s,n)=>'<div class="cvrow"><div><input data-cvh="'+n+'" value="'+esc(s.h)+'"><button class="btn" style="margin-top:8px" data-a="cvrm" data-n="'+n+'">移除</button></div><textarea data-cvt="'+n+'">'+esc(s.t)+'</textarea></div>').join('')+
   '<p><button class="btn" data-a="cvadd">＋ 新增區塊</button></p>'+
