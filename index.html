@@ -457,7 +457,7 @@ function renderFeatured(){
   $('#slides').innerHTML=fl.map((p,i)=>{
     const parts=String(p.title).split(/:\s*/),t1=parts.shift(),t2=parts.join(': ');
     const meta=[p.year,p.group,p.cat].filter(Boolean).map(x=>'<span>'+esc(x)+'</span>').join('');
-    return '<div class="sl'+(i===fi?' on':'')+'" data-open="'+esc(p.id)+'"><img class="im" src="'+src(p.images[0])+'" alt="'+esc(p.title)+'"'+(i?' loading="lazy"':'')+'><div class="scrim"></div>'+
+    return '<div class="sl'+(i===fi?' on':'')+'" data-open="'+esc(p.id)+'"><img class="im" style="object-position:50% '+(isFinite(p.fpos)&&p.fpos!==''?+p.fpos:50)+'%" src="'+src(p.images[0])+'" alt="'+esc(p.title)+'"'+(i?' loading="lazy"':'')+'><div class="scrim"></div>'+
     (p.year?'<div class="yr" aria-hidden="true">'+esc(p.year)+'</div>':'')+
     '<div class="cap"><div><div class="meta a a1">'+meta+'</div><h3 class="a a2"><span class="t1">'+esc(t1)+'</span>'+(t2?'<span class="t2">'+esc(t2)+'</span>':'')+'</h3>'+(p.sub?'<p class="zh a a3">'+esc(p.sub)+'</p>':'')+'</div><span class="go a a4">View<br>project →</span></div></div>'}).join('');
   $('#dots').innerHTML=fl.length>1?fl.map((p,i)=>'<button data-fd="'+i+'" class="'+(i===fi?'on':'')+'" aria-label="'+esc(p.title)+'"><i></i><small>'+pad(i+1)+'</small><span>'+esc(String(p.title).split(':')[0])+'</span></button>').join(''):'';
@@ -563,8 +563,8 @@ function lbClose(){$('#lb').hidden=true;$('#lbi').removeAttribute('src')}
 /* ---------- editors ---------- */
 function openEditor(id){
   const p=id?cur().find(x=>x.id===id):null;
-  draft=p?{id:p.id,order:p.order,title:p.title||'',sub:p.sub||'',year:p.year||'',cat:p.cat||'',loc:p.loc||'',award:p.award||'',credits:p.credits||'',video:p.video||'',thumb:p.thumb||'',desc:p.desc||'',images:[...(p.images||[])],group:p.group||'',featured:!!p.featured,pc:p.pc?Object.assign({},p.pc):null}
-    :{title:'',sub:'',year:'',cat:'',loc:'',award:'',credits:'',video:'',thumb:'',desc:'',images:[],group:'',featured:false,pc:null};
+  draft=p?{id:p.id,order:p.order,title:p.title||'',sub:p.sub||'',year:p.year||'',cat:p.cat||'',loc:p.loc||'',award:p.award||'',credits:p.credits||'',video:p.video||'',thumb:p.thumb||'',desc:p.desc||'',images:[...(p.images||[])],group:p.group||'',featured:!!p.featured,fpos:p.fpos!=null&&p.fpos!==''?+p.fpos:50,pc:p.pc?Object.assign({},p.pc):null}
+    :{title:'',sub:'',year:'',cat:'',loc:'',award:'',credits:'',video:'',thumb:'',desc:'',images:[],group:'',featured:false,fpos:50,pc:null};
   drawEditor();
 }
 function drawEditor(msg){
@@ -577,6 +577,7 @@ function drawEditor(msg){
   '<div class="row"><div><label>篩選分類（作品區上方的分類按鈕）</label><input id="f-group" list="grouplist" value="'+esc(d.group)+'" placeholder="例如：公共建築"><datalist id="grouplist">'+Object.keys(groups()).map(g=>'<option value="'+esc(g)+'">').join('')+'</datalist></div>'+
   '<div><label>地點（選填）</label><input id="f-loc" value="'+esc(d.loc)+'"></div></div>'+
   '<label style="color:var(--fg);margin-top:18px"><input type="checkbox" id="f-featured"'+(d.featured?' checked':'')+'>放進首頁「精選作品」輪播（使用第一張內頁圖片）</label>'+
+  '<label>輪播圖片的上下位置：<span id="fposv">'+(d.fpos)+'</span>%（0＝顯示最上方，100＝顯示最下方）</label><input type="range" id="f-fpos" min="0" max="100" step="5" value="'+esc(d.fpos)+'" style="padding:0;border:0" oninput="document.getElementById(\'fposv\').textContent=this.value">'+
   '<label>作品頁專屬配色</label><label style="color:var(--fg);margin-top:4px"><input type="checkbox" id="f-pcon"'+(d.pc?' checked':'')+'>使用專屬配色（不勾選則用網站配色）</label>'+
   '<div class="swatches"><label><input type="color" id="f-pcbg" value="'+esc(pc.bg)+'">底色</label><label><input type="color" id="f-pcfg" value="'+esc(pc.fg)+'">文字</label><label><input type="color" id="f-pcac" value="'+esc(pc.accent)+'">強調色</label></div>'+
   '<label>獲獎（選填，一行一項）</label><textarea class="s" id="f-award">'+esc(d.award)+'</textarea>'+
@@ -592,7 +593,7 @@ function drawEditor(msg){
 function keep(){
   if(!draft||!$('#f-title'))return;
   ['title','sub','year','cat','loc','award','credits','video','desc','group'].forEach(k=>draft[k]=$('#f-'+k).value);
-  draft.featured=$('#f-featured').checked;
+  draft.featured=$('#f-featured').checked;draft.fpos=+$('#f-fpos').value;
   draft.pc=$('#f-pcon').checked?{bg:$('#f-pcbg').value,fg:$('#f-pcfg').value,accent:$('#f-pcac').value}:null;
 }
 // ---- 圖片裁切與縮放 ----
@@ -683,7 +684,7 @@ async function save(){
   if(!draft.title.trim()){$('#msg').textContent='請輸入專案名稱。';return}
   $('#save').disabled=true;
   const ref=draft.id?db.collection('projects').doc(draft.id):db.collection('projects').doc();
-  const o={title:draft.title.trim(),sub:draft.sub.trim(),year:draft.year.trim(),cat:draft.cat.trim(),loc:draft.loc.trim(),award:draft.award.trim(),credits:draft.credits.trim(),video:draft.video.trim(),thumb:draft.thumb||'',desc:draft.desc,images:draft.images,order:draft.order||Date.now(),group:draft.group.trim(),featured:draft.featured};
+  const o={title:draft.title.trim(),sub:draft.sub.trim(),year:draft.year.trim(),cat:draft.cat.trim(),loc:draft.loc.trim(),award:draft.award.trim(),credits:draft.credits.trim(),video:draft.video.trim(),thumb:draft.thumb||'',desc:draft.desc,images:draft.images,order:draft.order||Date.now(),group:draft.group.trim(),featured:draft.featured,fpos:draft.fpos};
   if(draft.pc)o.pc=draft.pc;
   try{await ref.set(o);hide()}catch(e){$('#save').disabled=false;$('#msg').textContent='儲存失敗：'+(e&&e.message||e)}
 }
