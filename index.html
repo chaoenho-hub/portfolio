@@ -33,9 +33,10 @@ a{color:inherit}
 [hidden]{display:none!important}
 
 /* loader */
-#loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:transform .9s var(--ease),opacity .4s .5s}
-#loader .lg{font:700 clamp(72px,14vw,140px)/1 var(--disp);opacity:0;transform:scale(.9);animation:lgin .9s var(--ease) .1s forwards}
-#loader i{position:absolute;left:50%;top:calc(50% + clamp(52px,9vw,90px));height:2px;width:0;background:var(--accent);transform:translateX(-50%);animation:lgline 1s var(--ease) .35s forwards}
+#loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:0 20px;transition:transform .9s var(--ease),opacity .4s .5s}
+#loader .lg{font:700 clamp(40px,9vw,112px)/1 var(--disp);letter-spacing:-.035em;text-align:center;opacity:0;transform:scale(.9);animation:lgin .9s var(--ease) .1s forwards}
+#loader .lg em{color:var(--accent);font-style:normal}
+#loader i{display:block;height:2px;width:0;background:var(--accent);animation:lgline 1s var(--ease) .35s forwards}
 #loader.out{transform:translateY(-100%)}
 @keyframes lgin{to{opacity:1;transform:none}}@keyframes lgline{to{width:min(160px,30vw)}}
 
@@ -264,7 +265,7 @@ textarea.s{min-height:80px}
 </style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="lg">昭</div><i></i></div>
+<div id="loader" aria-hidden="true"><div class="lg">Hi, I'm Chaoen<em>.</em></div><i></i></div>
 <div id="glow" aria-hidden="true"><b></b><b></b></div>
 <nav id="nav"><div class="wrap navin">
   <div class="links">
@@ -347,7 +348,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const BLOBS={};const src=id=>BLOBS[id]||id;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-let db=null,assets=null,canEdit=false,projects=[],info={name:'賀昭恩',role:'',about:''},draft=null;
+let db=null,assets=null,canEdit=false,projects=[],info={name:'',role:'',about:''},draft=null;
 let theme={},ldraft=null,filter='全部',view='grid',curDetail=null;
 try{view=localStorage.getItem('chaoen-view')||'grid'}catch(e){}
 
