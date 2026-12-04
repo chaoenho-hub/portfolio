@@ -1,5 +1,5 @@
 // 作品集 App 的離線快取。內容（content.json 與網頁）每次優先抓最新版，沒網路時才用快取；圖片優先用快取。
-const CACHE = 'chaoen-portfolio-v4';
+const CACHE = 'chaoen-portfolio-v5';
 const CORE = ['./', 'index.html', 'content.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
